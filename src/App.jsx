@@ -16,10 +16,16 @@ const COLORS = [
 ];
 
 const DEFAULT_HABITS = [
-  "5,000 steps","10,000 steps","eyesight massage","hand massage","nail massage",
-  "eyelid massage","flossing","gasha","night-time sleep mask","80oz of water",
-  "read 20 mins","tidy up 1 area","meditate for 5 mins","go for a walk outside",
-  "stretch or do yoga","no screen time after 9pm",
+  "drink 8 glasses of water",
+  "go for a walk outside",
+  "read for 20 minutes",
+  "stretch or do yoga",
+  "meditate for 5 minutes",
+  "tidy up one area",
+  "eat a home cooked meal",
+  "get 8 hours of sleep",
+  "no screen time after 9pm",
+  "journal for 5 minutes",
 ];
 
 const LEVEL_TITLES = ["seedling","sprout","blossom","garden keeper","nature whisperer",
